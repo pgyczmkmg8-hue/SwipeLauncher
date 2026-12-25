@@ -9,6 +9,7 @@
 /* Begin PBXBuildFile section */
 		036A6EB243B1FDF903D46536 /* OpenLinkIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E92022A80E85CEC80E086EA /* OpenLinkIntent.swift */; };
 		1FE932998538E9D69559D9A9 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9B449ED826BA91AD6C1712B /* Config.swift */; };
+		24658071D9C357747C9FE7ED /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 6CB403BFFF36A529440DAE0D /* AppIcon.icon */; };
 		2EC0D09A49CEB749AA799C40 /* ComboLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 673CEAF226476D0803014974 /* ComboLogic.swift */; };
 		366F3E4C79A2BCFD3B5BD578 /* LauncherWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B0F6682C81D57A8B1AF2EE72 /* LauncherWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		3BF715F5463D07D635F0EC79 /* SwipeLauncherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE63B1E57BCA429B341C2061 /* SwipeLauncherApp.swift */; };
@@ -59,6 +60,7 @@
 		5806F5E2A5457BEEB3061D73 /* Widget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widget.entitlements; sourceTree = "<group>"; };
 		65470EB07BEB4F03DAADD2D2 /* DiagWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagWidget.swift; sourceTree = "<group>"; };
 		673CEAF226476D0803014974 /* ComboLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComboLogic.swift; sourceTree = "<group>"; };
+		6CB403BFFF36A529440DAE0D /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		76C3CDEA842749E1C1EC44C9 /* AppLock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLock.swift; sourceTree = "<group>"; };
 		935671B16B720105F0217B38 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		9A65F526A524E7AD9EB08DFF /* ShortcutHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShortcutHelper.swift; sourceTree = "<group>"; };
@@ -118,6 +120,7 @@
 			isa = PBXGroup;
 			children = (
 				44F657B66D8D7DB37D657341 /* App.entitlements */,
+				6CB403BFFF36A529440DAE0D /* AppIcon.icon */,
 				76C3CDEA842749E1C1EC44C9 /* AppLock.swift */,
 				172F17BEA3AE7E2A0B1A942E /* Assets.xcassets */,
 				0D458A28D50A57AEBC0D2884 /* Info.plist */,
@@ -210,6 +213,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				24658071D9C357747C9FE7ED /* AppIcon.icon in Resources */,
 				F32D76394DAB617C20F2931F /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -357,7 +361,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 37;
+				CURRENT_PROJECT_VERSION = 38;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -377,7 +381,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
-				MARKETING_VERSION = 1.15.1;
+				MARKETING_VERSION = 1.15.2;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -423,7 +427,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 37;
+				CURRENT_PROJECT_VERSION = 38;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = "";
 				ENABLE_NS_ASSERTIONS = NO;
@@ -437,7 +441,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
-				MARKETING_VERSION = 1.15.1;
+				MARKETING_VERSION = 1.15.2;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
